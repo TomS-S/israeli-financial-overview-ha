@@ -1,6 +1,5 @@
 name: "Financial Overview"
-# Must match server/package.json "version". Supervisor passes BUILD_VERSION to CI Docker builds from this value.
-version: "1.5.57"
+version: "1.5.59"
 slug: "bank_scraper"
 description: "Financial Overview (מבט כלכלי) — scrape Israeli banks and upload to Google Drive"
 url: "https://github.com/TomS-S/Israeli-Financial-Overview"
@@ -8,13 +7,10 @@ image: "ghcr.io/toms-s/israeli-financial-overview-addon-{arch}"
 panel_icon: "mdi:finance"
 panel_title: "Financial Overview"
 startup: application
-# Required for Home Assistant s6 base images: Docker's init must not wrap /init, or s6 throws "can only run as pid 1".
 init: false
 arch:
   - amd64
 ingress: true
-# Sidebar / Ingress proxy: Supervisor uses ONLY this static value (it does not read a user "port" from options).
-# The app must listen on the same port: ENV PORT=9203 in the Dockerfile, not configurable per install.
 ingress_port: 9203
 ingress_entry: /
 options: {}
