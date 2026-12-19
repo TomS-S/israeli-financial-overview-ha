@@ -1,5 +1,5 @@
 name: "Financial Overview"
-version: "1.5.59"
+version: "1.5.61"
 slug: "bank_scraper"
 description: "Financial Overview (מבט כלכלי) — scrape Israeli banks and upload to Google Drive"
 url: "https://github.com/TomS-S/Israeli-Financial-Overview"
